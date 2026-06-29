@@ -40,7 +40,12 @@
         "READ_MEDIA_VIDEO",
         "ACCESS_MEDIA_LOCATION",
         "WRITE_SETTINGS",
-        "SYSTEM_ALERT_WINDOW"
+        "SYSTEM_ALERT_WINDOW",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.WRITE_SETTINGS"
       ]
     },
     "plugins": [
@@ -55,7 +60,10 @@
       "expo-brightness"
     ],
     "extra": {
-      "eas": {}
-    }
+      "eas": {
+        "projectId": "385bc982-cd27-4243-b1af-dc18e4605929"
+      }
+    },
+    "owner": "mrwangb"
   }
 }
