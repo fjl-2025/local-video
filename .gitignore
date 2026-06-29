@@ -1,0 +1,30 @@
+# Expo
+.expo/
+dist/
+node_modules/
+
+# Android
+android/app/build/
+android/.gradle/
+android/build/
+*.apk
+*.aab
+*.hbc
+
+# iOS
+ios/Pods/
+ios/build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+android-build/
+ios-build/

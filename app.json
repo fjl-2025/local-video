@@ -1,0 +1,63 @@
+{
+  "expo": {
+    "name": "本地视频播放器",
+    "slug": "local-video",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#000000",
+    "splash": {
+      "backgroundColor": "#000000",
+      "resizeMode": "contain"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.videoplayer.local",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "需要访问您的相册以播放视频文件。",
+        "NSAppleMusicUsageDescription": "需要访问您的媒体库以播放视频。",
+        "UIFileSharingEnabled": true,
+        "LSSupportsOpeningDocumentsInPlace": true,
+        "UISupportedInterfaceOrientations": [
+          "UIInterfaceOrientationPortrait",
+          "UIInterfaceOrientationLandscapeLeft",
+          "UIInterfaceOrientationLandscapeRight",
+          "UIInterfaceOrientationPortraitUpsideDown"
+        ]
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#000000"
+      },
+      "package": "com.videoplayer.local",
+      "permissions": [
+        "READ_EXTERNAL_STORAGE",
+        "READ_MEDIA_VIDEO",
+        "ACCESS_MEDIA_LOCATION",
+        "WRITE_SETTINGS",
+        "SYSTEM_ALERT_WINDOW"
+      ]
+    },
+    "plugins": [
+      "expo-av",
+      "expo-media-library",
+      [
+        "expo-screen-orientation",
+        {
+          "initialOrientation": "ALL"
+        }
+      ],
+      "expo-brightness"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "local-video-player"
+      }
+    }
+  }
+}
