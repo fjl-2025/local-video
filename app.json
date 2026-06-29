@@ -55,9 +55,7 @@
       "expo-brightness"
     ],
     "extra": {
-      "eas": {
-        "projectId": "local-video-player"
-      }
+      "eas": {}
     }
   }
 }
